@@ -1,0 +1,118 @@
+﻿CÓD. EQUIPO,TIPO SISTEMA,FECHA,HORAS
+VM-20,Hidraulico,01-11-25,2.08
+VM-20,Llantas,01-11-25,1.70
+VM-24,Llantas,01-11-25,9.25
+VM-16,Chasis,01-11-25,3.17
+VM-24,Sistema Eléctrico Equipo,01-11-25,10.00
+VM-16,Chasis,02-11-25,11.00
+VM-19,Sistema Eléctrico Equipo,02-11-25,9.00
+VM-21,Chasis,02-11-25,2.67
+VM-20,Sistema Eléctrico Equipo,02-11-25,1.50
+VM-14,Chasis,03-11-25,11.00
+VM-17,Llantas,03-11-25,0.17
+VM-21,Chasis,03-11-25,1.00
+VM-23,Llantas,03-11-25,0.17
+VM-20,Hidraulico,03-11-25,1.05
+VM-20,Chasis,03-11-25,3.58
+VM-13,Llantas,04-11-25,3.83
+VM-21,Llantas,04-11-25,2.67
+VM-21,Llantas,04-11-25,2.75
+VM-14,Chasis,04-11-25,4.10
+VM-17,Cabina,04-11-25,10.00
+VM-21,Llantas,04-11-25,1.62
+VM-16,Cabina,05-11-25,1.42
+VM-16,Sistema Eléctrico Equipo,05-11-25,1.83
+VM-16,Llantas,05-11-25,1.17
+VM-20,Chasis,05-11-25,2.50
+VM-20,Sistema Eléctrico Equipo,05-11-25,1.20
+VM-21,Llantas,06-11-25,3.42
+VM-23,Llantas,06-11-25,3.13
+VM-13,Chasis,06-11-25,10.00
+VM-21,Llantas,06-11-25,0.73
+VM-23,Llantas,06-11-25,0.50
+VM-15,Chasis,07-11-25,6.50
+VM-16,Chasis,07-11-25,0.48
+VM-13,Chasis,07-11-25,0.17
+VM-14,Sistema Eléctrico Equipo,08-11-25,5.83
+VM-23,Llantas,08-11-25,2.00
+VM-23,Llantas,08-11-25,2.00
+VM-16,Llantas,08-11-25,1.18
+VM-17,Llantas,08-11-25,4.50
+VM-16,Cabina,09-11-25,0.50
+VM-16,Chasis,09-11-25,0.33
+VM-13,Llantas,10-11-25,2.32
+VM-14,Llantas,10-11-25,3.67
+VM-23,Llantas,10-11-25,1.33
+VM-17,Llantas,11-11-25,0.93
+VM-21,Cabina,11-11-25,1.00
+VM-13,Suspensión,11-11-25,1.53
+VM-21,Cabina,11-11-25,2.00
+VM-16,Chasis,12-11-25,1.58
+VM-17,Chasis,12-11-25,3.15
+VM-21,Chasis,12-11-25,1.42
+VM-14,Chasis,12-11-25,2.00
+VM-23,Llantas,12-11-25,0.58
+VM-17,Motor,13-11-25,11.00
+VM-21,Cabina,13-11-25,11.00
+VM-21,Sistema Eléctrico Equipo,13-11-25,0.17
+VM-20,Chasis,14-11-25,3.08
+VM-22,Cabina,14-11-25,11.00
+VM-23,Llantas,14-11-25,0.25
+VM-15,Motor,15-11-25,11.00
+VM-20,Suspensión,15-11-25,7.50
+VM-22,Cabina,15-11-25,11.00
+VM-15,Chasis,16-11-25,9.00
+VM-18,Cabina,16-11-25,11.00
+VM-23,Motor,16-11-25,2.00
+VM-14,Motor,17-11-25,1.37
+VM-19,Chasis,17-11-25,1.22
+VM-19,Llantas,17-11-25,2.67
+VM-21,Llantas,17-11-25,2.67
+VM-22,Llantas,17-11-25,1.37
+VM-23,Llantas,17-11-25,10.00
+VM-13,Chasis,18-11-25,5.00
+VM-22,Sistema Eléctrico Equipo,18-11-25,1.85
+VM-13,Sistema Eléctrico Equipo,18-11-25,2.02
+VM-16,Cabina,18-11-25,3.00
+VM-20,Sistema Eléctrico Equipo,18-11-25,5.00
+VM-22,Sistema Eléctrico Equipo,18-11-25,1.62
+VM-20,Cabina,19-11-25,4.00
+VM-14,Chasis,19-11-25,0.83
+VM-22,Llantas,19-11-25,1.17
+VM-14,Chasis,20-11-25,3.53
+VM-16,Chasis,20-11-25,4.17
+VM-17,Llantas,20-11-25,1.17
+VM-22,Llantas,20-11-25,3.13
+VM-14,Llantas,20-11-25,0.75
+VM-23,Chasis,21-11-25,1.75
+VM-23,Chasis,21-11-25,2.97
+VM-19,Sistema Eléctrico Equipo,21-11-25,0.83
+VM-22,Llantas,21-11-25,1.67
+VM-21,Llantas,22-11-25,2.33
+VM-22,Hidraulico,22-11-25,2.42
+VM-22,Llantas,22-11-25,1.53
+VM-13,Cabina,22-11-25,4.33
+VM-20,Cabina,22-11-25,1.20
+VM-14,Chasis,23-11-25,1.83
+VM-16,Chasis,23-11-25,9.00
+VM-19,Cabina,23-11-25,9.67
+VM-21,Cabina,23-11-25,9.50
+VM-23,Chasis,23-11-25,11.00
+VM-16,Sistema Eléctrico Equipo,23-11-25,2.83
+VM-17,Llantas,23-11-25,3.00
+VM-14,Chasis,24-11-25,1.77
+VM-22,Llantas,24-11-25,1.75
+VM-14,Llantas,25-11-25,1.23
+VM-19,Cabina,25-11-25,1.95
+VM-22,Llantas,25-11-25,2.17
+VM-23,Hidraulico,25-11-25,2.33
+VM-14,Llantas,25-11-25,1.33
+VM-16,Sistema Eléctrico Equipo,25-11-25,1.50
+VM-20,Chasis,25-11-25,3.50
+VM-21,Llantas,25-11-25,3.25
+VM-17,Transmisión,26-11-25,5.00
+VM-21,Chasis,26-11-25,2.00
+VM-21,Llantas,26-11-25,2.50
+VM-22,Llantas,26-11-25,1.00
+VM-23,Llantas,26-11-25,2.00
+VM-14,Llantas,26-11-25,2.67
